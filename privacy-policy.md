@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Astral Reborn Privacy Policy
 
-**Last updated:** December 18, 2026  
+**Last updated:** December 19, 2026  
 **Application:** Astral Reborn (`com.astralreborn.game`, Android)  
 **Data Controller:** Ángel del Río (Spain)  
 {% if site.astral_soporte_url %}**Contact & Privacy Requests:** [Astral Reborn Support]({{ site.astral_soporte_url }}){% else %}**Contact & Privacy Requests:** via the in-game feedback tool (**Settings → Account → Report**) or the support email listed on the Google Play Store page.{% endif %}
@@ -56,9 +56,9 @@ Legal basis: **explicit consent** (Art. 6(1)(a) GDPR).
 ### 2.5 Rewarded Ads (If You Choose to Watch an Ad)
 Legal basis: **consent** (Art. 6(1)(a) GDPR) for personalized ads where required, or **service delivery / legitimate interest** for non-personalized contextual ads.
 
-- When live ads are enabled, we use **AppLovin MAX** and mediated ad networks (such as Google AdMob, Meta Audience Network, Mintegral, Pangle, and Liftoff Monetize).
+- When live ads are enabled, we use **Unity LevelPlay** (Unity Technologies / ironSource mediation) together with **Unity Ads** and **Google AdMob**.
 - These networks may process your device Advertising ID (GAID), approximate IP address, device specifications, and ad interactions to serve videos, prevent ad fraud, and confirm rewards.
-- In the EEA, UK, and Switzerland, you can manage ad consent preferences through the consent dialog (UMP/GDPR). You can also reset or limit the Advertising ID in your Android device settings (*Settings → Google → Ads*).
+- In the EEA, UK, and Switzerland, you can manage ad consent preferences through the **Google UMP (GDPR)** consent dialog and update your choice anytime in **Settings → Ad Preferences (GDPR)** where applicable. You can also reset or limit the Advertising ID in your Android device settings (*Settings → Google → Ads*).
 
 ---
 
@@ -66,9 +66,8 @@ Legal basis: **consent** (Art. 6(1)(a) GDPR) for personalized ads where required
 
 We use trusted infrastructure providers that may process data inside or outside the EEA under appropriate legal safeguards (such as EU Standard Contractual Clauses or the EU-US Data Privacy Framework):
 
-- **Unity Technologies (Unity Gaming Services — Authentication, Cloud Save, Cloud Code, Leaderboards):** [Unity Privacy Policy](https://unity.com/legal/privacy-policy).
-- **Google LLC (Google Play, Google Play Billing, Google Play Games, Firebase Analytics, Firebase Crashlytics, Google AdMob / UMP):** [Google Privacy Policy](https://policies.google.com/privacy).
-- **AppLovin Corporation (AppLovin MAX & mediation partners):** [AppLovin Privacy Policy](https://www.applovin.com/privacy/).
+- **Unity Technologies (Unity Gaming Services — Authentication, Cloud Save, Cloud Code, Leaderboards — and Unity LevelPlay / Unity Ads / ironSource):** [Unity Privacy Policy](https://unity.com/legal/privacy-policy).
+- **Google LLC (Google Play, Google Play Billing, Google Play Games, Firebase Analytics, Firebase Crashlytics, Google AdMob & Google UMP):** [Google Privacy Policy](https://policies.google.com/privacy).
 
 ---
 

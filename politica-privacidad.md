@@ -5,7 +5,7 @@ permalink: /privacidad/
 
 # Política de privacidad de Astral Reborn
 
-**Última actualización:** 18 de diciembre de 2026  
+**Última actualización:** 19 de diciembre de 2026  
 **Aplicación:** Astral Reborn (`com.astralreborn.game`, Android)  
 **Responsable del tratamiento:** Ángel del Río (España)  
 {% if site.astral_soporte_url %}**Contacto y privacidad:** [Canal de soporte de Astral Reborn]({{ site.astral_soporte_url }}){% else %}**Contacto y privacidad:** a través del formulario de reportes dentro del juego (**Ajustes → Cuenta → Reportar**) o del correo de soporte indicado en la ficha de Google Play.{% endif %}
@@ -56,9 +56,9 @@ Base jurídica: **consentimiento explícito** (art. 6.1.a RGPD).
 ### 2.5 Anuncios recompensados (si decides ver un anuncio)
 Base jurídica: **consentimiento** (art. 6.1.a RGPD) cuando corresponda para anuncios personalizados, o **ejecución de la función solicitada / interés legítimo** para anuncios contextuales no personalizados.
 
-- Cuando los anuncios están activos en el juego, utilizamos **AppLovin MAX** y redes de mediación asociadas (como Google AdMob, Meta Audience Network, Mintegral, Pangle y Liftoff Monetize).
+- Cuando los anuncios están activos en el juego, utilizamos **Unity LevelPlay** (plataforma de mediación de Unity Technologies / ironSource) junto con **Unity Ads** y **Google AdMob**.
 - Estas redes pueden tratar identificadores de publicidad del dispositivo (GAID), dirección IP aproximada, información técnica del dispositivo e interacciones con el anuncio para mostrar el vídeo, evitar fraude publicitario y confirmar la recompensa.
-- En el Espacio Económico Europeo (EEE), Reino Unido y Suiza puedes gestionar tus preferencias mediante el formulario de consentimiento (UMP/GDPR). También puedes restablecer o limitar el ID de publicidad en los ajustes de Android (*Ajustes → Google → Anuncios*).
+- En el Espacio Económico Europeo (EEE), Reino Unido y Suiza puedes gestionar tus preferencias mediante el formulario de consentimiento de **Google UMP (GDPR)** al iniciar y modificar tu decisión en cualquier momento desde **Ajustes → Preferencias de anuncios (RGPD)** cuando corresponda. También puedes restablecer o limitar el ID de publicidad en los ajustes de Android (*Ajustes → Google → Anuncios*).
 
 ---
 
@@ -66,9 +66,8 @@ Base jurídica: **consentimiento** (art. 6.1.a RGPD) cuando corresponda para anu
 
 Para operar el juego trabajamos con proveedores tecnológicos reconocidos que pueden tratar datos en servidores situados dentro o fuera del EEE con las garantías legales aplicables (como Cláusulas Contractuales Tipo de la UE o el Marco de Privacidad de Datos UE-EE. UU.):
 
-- **Unity Technologies (Unity Gaming Services — Authentication, Cloud Save, Cloud Code, Leaderboards):** [Política de privacidad de Unity](https://unity.com/legal/privacy-policy).
-- **Google LLC (Google Play, Google Play Billing, Google Play Games, Firebase Analytics, Firebase Crashlytics, Google AdMob / UMP):** [Política de privacidad de Google](https://policies.google.com/privacy).
-- **AppLovin Corporation (AppLovin MAX y socios de mediación):** [Política de privacidad de AppLovin](https://www.applovin.com/privacy/).
+- **Unity Technologies (Unity Gaming Services — Authentication, Cloud Save, Cloud Code, Leaderboards — y Unity LevelPlay / Unity Ads / ironSource):** [Política de privacidad de Unity](https://unity.com/legal/privacy-policy).
+- **Google LLC (Google Play, Google Play Billing, Google Play Games, Firebase Analytics, Firebase Crashlytics, Google AdMob y Google UMP):** [Política de privacidad de Google](https://policies.google.com/privacy).
 
 ---
 
