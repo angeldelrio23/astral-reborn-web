@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Astral Reborn Privacy Policy
 
-**Last updated:** December 19, 2026  
+**Last updated:** December 22, 2026  
 **Application:** Astral Reborn (`com.astralreborn.game`, Android)  
 **Data Controller:** Ángel del Río (Spain)  
 {% if site.astral_soporte_url %}**Contact & Privacy Requests:** [Astral Reborn Support]({{ site.astral_soporte_url }}){% else %}**Contact & Privacy Requests:** via the in-game feedback tool (**Settings → Account → Report**) or the support email listed on the Google Play Store page.{% endif %}
@@ -30,7 +30,7 @@ permalink: /privacy/
 Legal basis: **performance of a contract** (Art. 6(1)(b) GDPR).
 
 - **Player ID** assigned by Unity Authentication (anonymous by default).
-- **Display name and avatar** chosen by you (or a generated placeholder name).
+- **Display name and avatar** chosen by you (or a generated placeholder name). Your display name is public in leaderboards, Leagues, and Guilds: **do not enter personal data** (real name, email, phone number, etc.) in your nickname.
 - **Optional sign-in credentials** (username/password managed by Unity Authentication; we never store your plaintext password in game files). If **Google Play Games** is enabled, the associated sign-in identifier.
 - **Gameplay state:** progress, inventory, settings, leaderboard and League scores, Guild membership and preset quick-chat phrases (no free-text chat), friends list, in-game mailbox, and server-side anti-cheat validation metadata.
 - **Player reports:** the message you voluntarily submit through the in-game report form, together with basic technical context to investigate the issue.
@@ -76,7 +76,7 @@ We use trusted infrastructure providers that may process data inside or outside 
 - **Account and save data:** retained while your account is active or until you request deletion.
 - **Reports and crash logs:** retained as long as needed to diagnose issues and keep the game stable.
 - **Purchase receipt tokens:** retained in pseudonymized form (without your player ID in new records after deletion) as needed to prevent duplicate redemptions, combat fraud, and meet legal obligations.
-- **Archived leaderboards:** active leaderboards are purged on account deletion; historical archived League snapshots in UGS are technically read-only.
+- **Archived leaderboards:** active leaderboards are purged on account deletion. Unity Gaming Services does not support deleting an individual player from an archived League version; therefore, if an erasure request (Art. 17 GDPR) affects archived versions of past Leagues, we delete the affected archived version in full.
 
 ---
 

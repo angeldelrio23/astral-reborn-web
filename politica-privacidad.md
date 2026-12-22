@@ -5,7 +5,7 @@ permalink: /privacidad/
 
 # Política de privacidad de Astral Reborn
 
-**Última actualización:** 19 de diciembre de 2026  
+**Última actualización:** 22 de diciembre de 2026  
 **Aplicación:** Astral Reborn (`com.astralreborn.game`, Android)  
 **Responsable del tratamiento:** Ángel del Río (España)  
 {% if site.astral_soporte_url %}**Contacto y privacidad:** [Canal de soporte de Astral Reborn]({{ site.astral_soporte_url }}){% else %}**Contacto y privacidad:** a través del formulario de reportes dentro del juego (**Ajustes → Cuenta → Reportar**) o del correo de soporte indicado en la ficha de Google Play.{% endif %}
@@ -30,7 +30,7 @@ permalink: /privacidad/
 Base jurídica: **ejecución del contrato** (art. 6.1.b RGPD).
 
 - **Identificador de jugador** asignado por Unity Authentication (anónimo por defecto).
-- **Nombre visible y avatar** elegidos por el jugador (si no eliges nombre, se genera uno genérico).
+- **Nombre visible y avatar** elegidos por el jugador (si no eliges nombre, se genera uno genérico). El nombre visible es público en clasificaciones, Ligas y Gremios: **no introduzcas datos personales** (nombre real, email, teléfono, etc.) en tu apodo.
 - **Credenciales de vinculación opcionales** (usuario y contraseña gestionados por Unity Authentication; no recibimos ni almacenamos tu contraseña en claro en nuestros archivos de juego). Si se habilita **Google Play Juegos**, el identificador de vinculación correspondiente.
 - **Datos de la partida:** progreso, inventario, configuraciones, puntuaciones de clasificación y Ligas, pertenencia y actividad en Gremios (solo frases predefinidas, sin chat de texto libre), lista de amigos, buzón de recompensas y registros técnicos de validación anti-trampas.
 - **Reportes enviados por el jugador:** el texto voluntario que escribas al enviarnos un reporte desde Ajustes junto con datos básicos de estado para poder investigarlo.
@@ -76,7 +76,7 @@ Para operar el juego trabajamos con proveedores tecnológicos reconocidos que pu
 - **Cuenta y partida:** mientras tu cuenta permanezca activa o hasta que solicites su eliminación.
 - **Reportes y diagnósticos de fallos:** el tiempo necesario para corregir incidencias técnicas y mantener la estabilidad del servicio.
 - **Registros técnicos de recibos de compra:** se conservan de forma seudonimizada (sin tu identificador de jugador en los nuevos registros tras el borrado) durante el tiempo necesario para prevenir fraude, evitar reenvíos duplicados y cumplir obligaciones legales.
-- **Clasificaciones archivadas:** las tablas activas se purgan al eliminar la cuenta; las versiones históricas archivadas de ligas pasadas en UGS son de solo lectura técnica.
+- **Clasificaciones archivadas:** las tablas activas se purgan al eliminar la cuenta. Unity Gaming Services no permite borrar a un jugador concreto dentro de una versión archivada de ligas pasadas; por ello, si una solicitud de supresión (art. 17 RGPD) afecta a versiones archivadas, eliminamos la versión archivada afectada completa.
 
 ---
 
