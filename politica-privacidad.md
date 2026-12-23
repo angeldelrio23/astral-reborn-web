@@ -8,7 +8,7 @@ permalink: /privacidad/
 **Última actualización:** 22 de diciembre de 2026  
 **Aplicación:** Astral Reborn (`com.astralreborn.game`, Android)  
 **Responsable del tratamiento:** Ángel del Río (España)  
-{% if site.astral_soporte_url %}**Contacto y privacidad:** [Canal de soporte de Astral Reborn]({{ site.astral_soporte_url }}){% else %}**Contacto y privacidad:** a través del formulario de reportes dentro del juego (**Ajustes → Cuenta → Reportar**) o del correo de soporte indicado en la ficha de Google Play.{% endif %}
+{% if site.astral_soporte_url %}**Contacto y privacidad:** [Canal de soporte de Astral Reborn]({{ site.astral_soporte_url }}){% else %}**Contacto y privacidad:** a través del formulario de reportes dentro del juego (**Ajustes → Reportar fallo / mejora**) o del correo de soporte indicado en la ficha de Google Play.{% endif %}
 
 *Available in English: [Privacy Policy]({{ '/privacy/' | relative_url }}).*
 
@@ -82,7 +82,7 @@ Para operar el juego trabajamos con proveedores tecnológicos reconocidos que pu
 
 ## 5. Eliminación de cuenta y datos
 
-Puedes eliminar tu cuenta y tus datos directamente desde el juego en **Ajustes → Cuenta → Eliminar cuenta**, o solicitarlo por el canal de soporte si no tienes acceso a la app.
+Puedes eliminar tu cuenta y tus datos directamente desde el juego en **Ajustes → Cuenta y partida en la nube → Eliminar cuenta y partida**, o solicitarlo por el canal de soporte si no tienes acceso a la app.
 
 Consulta el detalle completo de qué se elimina y cómo funciona el proceso en nuestra página de [Eliminación de cuenta]({{ '/eliminar-cuenta/' | relative_url }}).
 
@@ -99,7 +99,7 @@ Si resides en la Unión Europea / EEE (incluida España) o en una jurisdicción 
 - **Retirada del consentimiento** en cualquier momento (analítica en **Ajustes → Analítica anónima**, y consentimiento publicitario en los ajustes de privacidad / dispositivo), sin que afecte a la licitud del tratamiento previo.
 - **Reclamación** ante una autoridad de control competente (en España, la [Agencia Española de Protección de Datos — AEPD](https://www.aepd.es)).
 
-Para ejercer cualquiera de estos derechos, escríbenos indicando tu **ID de jugador** (visible en **Ajustes → Cuenta**) sin enviarnos nunca tu contraseña{% if site.astral_soporte_url %} a través de [soporte]({{ site.astral_soporte_url }}){% endif %}.
+Para ejercer cualquiera de estos derechos, escríbenos indicando tu **ID de jugador** (visible en **Ajustes → Cuenta y partida en la nube**) sin enviarnos nunca tu contraseña{% if site.astral_soporte_url %} a través de [soporte]({{ site.astral_soporte_url }}){% endif %}.
 
 ---
 

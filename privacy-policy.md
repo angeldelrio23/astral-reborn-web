@@ -8,7 +8,7 @@ permalink: /privacy/
 **Last updated:** December 22, 2026  
 **Application:** Astral Reborn (`com.astralreborn.game`, Android)  
 **Data Controller:** Ángel del Río (Spain)  
-{% if site.astral_soporte_url %}**Contact & Privacy Requests:** [Astral Reborn Support]({{ site.astral_soporte_url }}){% else %}**Contact & Privacy Requests:** via the in-game feedback tool (**Settings → Account → Report**) or the support email listed on the Google Play Store page.{% endif %}
+{% if site.astral_soporte_url %}**Contact & Privacy Requests:** [Astral Reborn Support]({{ site.astral_soporte_url }}){% else %}**Contact & Privacy Requests:** via the in-game feedback tool (**Settings → Report a Bug / Idea**) or the support email listed on the Google Play Store page.{% endif %}
 
 *Disponible en español: [Política de privacidad]({{ '/privacidad/' | relative_url }}).*
 
@@ -82,7 +82,7 @@ We use trusted infrastructure providers that may process data inside or outside 
 
 ## 5. Account and Data Deletion
 
-You can delete your account directly inside the game via **Settings → Account → Delete account**, or request deletion through support if you cannot access the app.
+You can delete your account directly inside the game via **Settings → Account and cloud game → Delete account and game**, or request deletion through support if you cannot access the app.
 
 See full details on what is deleted and how the process works on our [Account Deletion]({{ '/delete-account/' | relative_url }}) page.
 
@@ -99,7 +99,7 @@ Where applicable (including the EU/EEA and UK), you have the right to:
 - **Withdraw consent** at any time (analytics in **Settings → Anonymous analytics**, ad preferences via privacy/device settings) without affecting the lawfulness of prior processing.
 - **Lodge a complaint** with your local supervisory authority (in Spain, the [Spanish Data Protection Agency — AEPD](https://www.aepd.es)).
 
-To exercise these rights, please include your **Player ID** (found in **Settings → Account**) and never send your password{% if site.astral_soporte_url %} via [support]({{ site.astral_soporte_url }}){% endif %}.
+To exercise these rights, please include your **Player ID** (found in **Settings → Account and cloud game**) and never send your password{% if site.astral_soporte_url %} via [support]({{ site.astral_soporte_url }}){% endif %}.
 
 ---
 
